@@ -5,3 +5,9 @@ The [CRC 1415](https://tu-dresden.de/mn/chemie/sfb1415) aims to establish the ne
 - Achieve understanding on the 2DM's formation & structure-property relationship with the support of advanced theoretical modelling methods.
 
 The CRC 1415 is funded by the Deutsche Forschungsgemeinschaft (DFG, German Research Foundation) – [Project-ID 417590517](https://gepris.dfg.de/gepris/projekt/417590517).
+
+Public available datasets/software/publications can also be found here:
+- [Zenodo CRC1415 community](https://zenodo.org/communities/crc1415)  
+- [RODARE CRC1415 community](https://rodare.hzdr.de/communities/crc1415)
+- [OPARA TU Dresden](https://opara.zih.tu-dresden.de)
+- [RADAR Service](https://www.radar-service.eu)
